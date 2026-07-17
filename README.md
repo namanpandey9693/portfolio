@@ -1,2 +1,4 @@
 # portfolio
-I am a passionate Computer Science student at Parul University with a strong interest in programming and web development. Skilled in C++, HTML, CSS, and currently learning Java and DSA, I enjoy building creative projects and exploring data structures. My goal is to create impactful solutions and grow as a developer while contributing to innovative teams. This portfolio showcases my skills, projects, and journey as I prepare for professional opportunities.
+## Summary
+
+This project is my personal portfolio website. It showcases my skills, projects, and learning journey in Artificial Intelligence, Machine Learning, C++, HTML, CSS, JavaScript, and web development. The goal of this portfolio is to present my work and achievements in a professional way.
