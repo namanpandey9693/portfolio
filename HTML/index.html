@@ -1,498 +1,774 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of a passionate Computer Science (AIML) student skilled in C++, HTML, CSS, and Data Structures. Explore projects, skills, and education at Parul University.">
-  <meta name="keywords" content="portfolio, computer science, C++, web development, data structures, Parul University">
-  <meta name="author" content="Your Name">
-  <title>Portfolio | Computer Science (AIML) Student & Developer</title>
-  <link rel="stylesheet" href="style.css">
-  <!-- Lucide Icons CDN -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naman Kumar Pandey | AI &amp; ML Developer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Naman Kumar Pandey — B.Tech Artificial Intelligence &amp; Machine Learning student at Parul University, Vadodara. Passionate about AI-powered applications, DSA, and modern web development."
+  />
+  <meta
+    name="keywords"
+    content="Naman Kumar Pandey, Artificial Intelligence, Machine Learning, B.Tech AIML, Parul University, C++, Python, JavaScript, Web Development, Portfolio"
+  />
+  <meta name="author" content="Naman Kumar Pandey" />
+  <meta name="theme-color" content="#0a0a0f" />
+  <link rel="canonical" href="https://naman9693.vercel.app/" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://naman9693.vercel.app/" />
+  <meta property="og:title" content="Naman Kumar Pandey | Building Intelligent Solutions with AI &amp; Code" />
+  <meta
+    property="og:description"
+    content="B.Tech AI &amp; ML student at Parul University building AI-powered applications, structured web platforms, and algorithmic solutions."
+  />
+  <meta property="og:image" content="https://naman9693.vercel.app/img.1.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Naman Kumar Pandey | AI &amp; ML Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Building Intelligent Solutions with AI &amp; Code. Explore projects, certifications, hackathons, and resume."
+  />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Custom Cursor (Desktop) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
   <!-- ============================================
-       NAVIGATION
+       NAVBAR
        ============================================ -->
-  <nav class="navbar" id="navbar">
-    <div class="container">
-      <a href="#hero" class="nav-logo">
-        Portfolio<span class="dot"></span>
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Naman Kumar Pandey Home">
+        <span class="logo-mark" aria-hidden="true">NK</span>
+        <span class="logo-text">Naman Pandey</span>
       </a>
-      <div class="nav-links" id="navLinks">
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
         <a href="#about" class="nav-link">About</a>
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
         <a href="#education" class="nav-link">Education</a>
-        <a href="#contact" class="nav-cta">Contact Me</a>
-      </div>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-  </nav>
-  <div class="nav-overlay" id="navOverlay"></div>
-  <!-- ============================================
-       HERO SECTION
-       ============================================ -->
-  <section class="hero" id="hero">
-    <div class="hero-grid-pattern"></div>
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-badge">
-          <span class="status-dot"></span>
-          Open to Internship Opportunities
-        </div>
-        <h1 class="hero-title">
-          Hi, I'm <span class="highlight">Naman kumar pandey</span>
-        </h1>
-        <p class="hero-subtitle">
-          A passionate <span id="typingText" style="color: var(--accent); font-weight: 600;">Computer Science (AIML) Student</span><span style="animation: blink 1s infinite; color: var(--accent);">|</span>
-          <br>building elegant solutions with clean code and creative thinking.
-        </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">
-            View My Work
-            <span class="btn-icon">→</span>
-          </a>
-          <a href="#contact" class="btn btn-secondary">
-            Get in Touch
-          </a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-item">
-            <div class="stat-number" data-count="5" data-suffix="+">0</div>
-            <div class="stat-label">Projects</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number" data-count="3" data-suffix="+">0</div>
-            <div class="stat-label">Languages</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-number" data-count="100" data-suffix="+">0</div>
-            <div class="stat-label">DSA Problems</div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-image">
-        <div class="hero-photo-wrapper">
-          <img src="img.1.jpeg" alt="Professional photo" class="hero-photo">
-          <div class="floating-badge badge-1">
-            <span class="badge-icon">💻</span>
-            C++ Developer
-          </div>
-          <div class="floating-badge badge-2">
-            <span class="badge-icon">🎓</span>
-            Parul University
-          </div>
-        </div>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="nav-mobile-cta">Hire Me</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle Dark / Light Mode"
+        >
+          <i class="fas fa-sun"></i>
+        </button>
+        <a href="#contact" class="hire-me-btn">
+          <span>Hire Me</span>
+          <div class="btn-glow" aria-hidden="true"></div>
+        </a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
-  </section>
-  <!-- ============================================
-       ABOUT SECTION
-       ============================================ -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label">About Me</span>
-        <h2 class="section-title">Get to Know Me</h2>
-        <p class="section-subtitle">A brief introduction about who I am, what I do, and what drives my passion for technology.</p>
-      </div>
-      <div class="about-grid">
-        <div class="about-image-wrapper reveal">
-          <img src="img.1.jpeg" alt="About me photo" class="about-image">
-          <div class="about-image-accent"></div>
-        </div>
-        <div class="about-content reveal reveal-delay-1">
-          <h3>Computer Science Student & Aspiring Developer</h3>
-          <p>
-            I'm a dedicated Computer Science student at <strong>Parul University</strong> with a deep passion for programming and problem-solving. My journey in tech began with curiosity about how software works, and it has since evolved into a commitment to building meaningful applications.
+  </header>
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+  <main>
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section class="hero" id="home">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="hero-content hero-inline">
+        <div class="hero-text">
+          <div class="hero-badge reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech AI &amp; ML · Open to Internships</span>
+          </div>
+
+          <p class="hero-greeting reveal">Hi, I'm <span aria-hidden="true">👋</span></p>
+          <h1 class="hero-name reveal">
+            <span class="gradient-text">Naman Kumar Pandey</span>
+          </h1>
+
+          <div class="typewriter-wrapper reveal">
+            <span class="typewriter-prefix">I'm an&nbsp;</span>
+            <span class="typewriter-text" id="typewriter">AI/ML Enthusiast</span>
+            <span class="typewriter-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-headline reveal">Building Intelligent Solutions with AI &amp; Code.</p>
+          <p class="hero-tagline reveal">
+            B.Tech student in Artificial Intelligence &amp; Machine Learning at Parul University, Vadodara — building AI-powered applications and structured web solutions.
           </p>
-          <p>
-            I specialize in <strong>C++</strong> and <strong>web technologies</strong>, with a strong foundation in <strong>Data Structures and Algorithms</strong>. I love tackling complex problems and turning ideas into clean, efficient code. Currently, I'm seeking internship opportunities where I can apply my skills, learn from experienced professionals, and contribute to impactful projects.
+
+          <div class="hero-buttons reveal">
+            <a href="#projects" class="btn btn-primary" id="viewProjectsBtn">
+              <span>View Projects</span>
+              <i class="fas fa-arrow-right"></i>
+              <div class="btn-glow" aria-hidden="true"></div>
+            </a>
+            <a
+              href="assets/Naman_Kumar_Pandey_Resume.pdf"
+              download="Naman_Kumar_Pandey_Resume.pdf"
+              class="btn btn-outline"
+              id="downloadResumeBtn"
+            >
+              <i class="fas fa-download"></i>
+              <span>Download Resume</span>
+            </a>
+            <a
+              href="assets/Naman_Kumar_Pandey_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+              id="viewResumeBtn"
+            >
+              <i class="fas fa-eye"></i>
+              <span>View Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials reveal">
+            <a
+              href="https://github.com/namanpandey9693"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn"
+              title="GitHub"
+              aria-label="GitHub profile"
+            >
+              <i class="fab fa-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/naman-pandey-744313379"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn"
+              title="LinkedIn"
+              aria-label="LinkedIn profile"
+            >
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a
+              href="https://leetcode.com/u/Naman_pandey_01/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn"
+              title="LeetCode"
+              aria-label="LeetCode profile"
+            >
+              <i class="fas fa-code"></i>
+            </a>
+            <a
+              href="https://x.com/its__nmn_01"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn"
+              title="X (Twitter)"
+              aria-label="X Twitter profile"
+            >
+              <i class="fab fa-x-twitter"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/its_nmn__01?igsh=MW0yam9zN3h1aDhtMA=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon-btn"
+              title="Instagram"
+              aria-label="Instagram profile"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="mailto:namanpandey9693@gmail.com"
+              class="social-icon-btn"
+              title="Email"
+              aria-label="Send email to namanpandey9693@gmail.com"
+            >
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-photo-wrapper">
+            <div class="photo-ring" aria-hidden="true"></div>
+            <div class="photo-placeholder">
+              <img src="img.1.jpeg" alt="Naman Kumar Pandey portrait" />
+            </div>
+            <div class="floating-badge badge-top">
+              <i class="fas fa-brain"></i>
+              <span>AI &amp; ML</span>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <i class="fas fa-graduation-cap"></i>
+              <span>Parul University</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+        <div class="mouse" aria-hidden="true">
+          <div class="wheel"></div>
+        </div>
+        <span>Scroll Down</span>
+      </a>
+    </section>
+
+    <!-- ============================================
+         ABOUT SECTION
+         ============================================ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title"><span class="gradient-text">Get to Know Me</span></h2>
+          <p class="section-subtitle">
+            Academic focus, engineering principles, and passion for AI-driven software.
           </p>
-          <div class="about-details">
-            <div class="about-detail-item">
-              <div class="about-detail-icon">📍</div>
-              <div class="about-detail-text">
-                <div class="label">Location</div>
-                <div class="value">Gujarat, India</div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-left reveal">
+            <div class="about-photo-card glass-card">
+              <img src="img.1.jpeg" alt="Naman Kumar Pandey" loading="lazy" />
+              <div class="about-photo-caption">
+                <span class="status-dot" aria-hidden="true"></span>
+                B.Tech (AI &amp; ML) · Parul University
               </div>
             </div>
-            <div class="about-detail-item">
-              <div class="about-detail-icon">🎓</div>
-              <div class="about-detail-text">
-                <div class="label">Education</div>
-                <div class="value">Parul University</div>
-              </div>
-            </div>
-            <div class="about-detail-item">
-              <div class="about-detail-icon">💼</div>
-              <div class="about-detail-text">
-                <div class="label">Status</div>
-                <div class="value">Open to Internships</div>
-              </div>
-            </div>
-            <div class="about-detail-item">
-              <div class="about-detail-icon">🌐</div>
-              <div class="about-detail-text">
-                <div class="label">Languages</div>
-                <div class="value">English, Hindi</div>
-              </div>
+
+            <div class="about-stats" id="aboutStats">
+              <!-- Populated by script.js -->
             </div>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ============================================
-       SKILLS SECTION
-       ============================================ -->
-  <section class="section section-alt" id="skills">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label">Skills</span>
-        <h2 class="section-title">My Technical Toolkit</h2>
-        <p class="section-subtitle">Technologies and concepts I've been working with and continuously improving upon.</p>
-      </div>
-      <div class="skills-grid">
-        <!-- Skill Card 1: Programming -->
-        <div class="skill-card reveal">
-          <div class="skill-card-icon">⚡</div>
-          <h3>Programming Languages</h3>
-          <p>Strong command of C++ with focus on writing efficient, optimized code for competitive programming and real-world applications.</p>
-          <div class="skill-tags">
-            <span class="skill-tag">C++</span>
-            <span class="skill-tag">C</span>
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">OOP</span>
-            <span class="skill-tag">STL</span>
-          </div>
-        </div>
-        <!-- Skill Card 2: Web Development -->
-        <div class="skill-card reveal reveal-delay-1">
-          <div class="skill-card-icon">🌐</div>
-          <h3>Web Development</h3>
-          <p>Building responsive, visually appealing websites using modern HTML5 and CSS3 techniques with clean semantic markup.</p>
-          <div class="skill-tags">
-            <span class="skill-tag">HTML5</span>
-            <span class="skill-tag">CSS3</span>
-            <span class="skill-tag">JavaScript</span>
-            <span class="skill-tag">Responsive Design</span>
-          </div>
-        </div>
-        <!-- Skill Card 3: DSA -->
-        <div class="skill-card reveal reveal-delay-2">
-          <div class="skill-card-icon">🧠</div>
-          <h3>Data Structures & Algorithms</h3>
-          <p>Solid understanding of core DSA concepts including arrays, linked lists, trees, graphs, sorting, and searching algorithms.</p>
-          <div class="skill-tags">
-            <span class="skill-tag">Arrays</span>
-            <span class="skill-tag">Linked Lists</span>
-            <span class="skill-tag">Trees</span>
-            <span class="skill-tag">Graphs</span>
-            <span class="skill-tag">Sorting</span>
-          </div>
-        </div>
-      </div>
-      <!-- Skill Progress Bars -->
-      <div class="skill-bars reveal" style="max-width: 700px; margin: 48px auto 0;">
-        <div class="skill-bar-item">
-          <div class="skill-bar-header">
-            <span class="skill-bar-name">C++ / C</span>
-            <span class="skill-bar-percent">85%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" data-width="85%"></div>
-          </div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-header">
-            <span class="skill-bar-name">HTML & CSS</span>
-            <span class="skill-bar-percent">80%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" data-width="80%"></div>
-          </div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-header">
-            <span class="skill-bar-name">Data Structures & Algorithms</span>
-            <span class="skill-bar-percent">75%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" data-width="75%"></div>
-          </div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-header">
-            <span class="skill-bar-name">JavaScript</span>
-            <span class="skill-bar-percent">65%</span>
-          </div>
-          <div class="skill-bar-track">
-            <div class="skill-bar-fill" data-width="65%"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ============================================
-       PROJECTS SECTION
-       ============================================ -->
-  <section class="section" id="projects">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label">Projects</span>
-        <h2 class="section-title">Featured Work</h2>
-        <p class="section-subtitle">A selection of projects that showcase my skills and passion for building quality software.</p>
-      </div>
-      <div class="projects-grid">
-        <!-- Project 1 -->
-        <div class="project-card reveal">
-          <div class="project-image">
-            <img src="Data structure.jpg" alt="DSA Visualizer Project Screenshot">
-            <div class="project-image-overlay">
-              <a href="https://github.com/namanpandey9693" target="_blank" class="project-overlay-btn">
-                View Project →
-              </a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-tech">
-              <span class="project-tech-tag">C++</span>
-              <span class="project-tech-tag">Algorithms</span>
-              <span class="project-tech-tag">DSA</span>
-            </div>
-            <h3>DSA Visualizer</h3>
-            <p>An interactive tool to visualize sorting algorithms (Bubble, Merge, Quick Sort) and data structures like stacks, queues, and binary trees in action.</p>
-            <div class="project-links">
-              <a href="https://github.com/namanpandey9693" target="_blank" class="project-link project-link-github">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                GitHub
-              </a>
-              <a href="#" class="project-link project-link-demo">
-                Live Demo →
-              </a>
-            </div>
-          </div>
-        </div>
-        <!-- Project 2 -->
-        <div class="project-card reveal reveal-delay-1">
-          <div class="project-image">
-            <img src="portfolio.jpg" alt="Portfolio Website Project Screenshot">
-            <div class="project-image-overlay">
-              <a href="https://github.com/namanpandey9693" target="_blank" class="project-overlay-btn">
-                View Project →
-              </a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-tech">
-              <span class="project-tech-tag">HTML5</span>
-              <span class="project-tech-tag">CSS3</span>
-              <span class="project-tech-tag">JavaScript</span>
-            </div>
-            <h3>Responsive Portfolio Website</h3>
-            <p>A modern, fully responsive portfolio website built from scratch with smooth animations, glassmorphism effects, and clean UI/UX design principles.</p>
-            <div class="project-links">
-              <a href="https://github.com/namanpandey9693" target="_blank" class="project-link project-link-github">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                GitHub
-              </a>
-              <a href="#" class="project-link project-link-demo">
-                Live Demo →
-              </a>
-            </div>
-          </div>
-        </div>
-        <!-- Project 3 -->
-        <div class="project-card reveal reveal-delay-2">
-          <div class="project-image">
-            <img src="Alograthim.jpg" alt="Sorting Algorithm Analyzer Project Screenshot">
-            <div class="project-image-overlay">
-              <a href="https://github.com/namanpandey9693" target="_blank" class="project-overlay-btn">
-                View Project →
-              </a>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-tech">
-              <span class="project-tech-tag">C++</span>
-              <span class="project-tech-tag">Sorting</span>
-              <span class="project-tech-tag">Analysis</span>
-            </div>
-            <h3>Sorting Algorithm Analyzer</h3>
-            <p>A C++ application that benchmarks and compares sorting algorithms, measuring time complexity with various input sizes and visualizing performance metrics.</p>
-            <div class="project-links">
-              <a href="https://github.com/namanpandey9693" target="_blank" class="project-link project-link-github">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                GitHub
-              </a>
-              <a href="#" class="project-link project-link-demo">
-                Live Demo →
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ============================================
-       EDUCATION SECTION
-       ============================================ -->
-  <section class="section section-alt" id="education">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label">Education</span>
-        <h2 class="section-title">Academic Journey</h2>
-        <p class="section-subtitle">My educational background and academic achievements that shaped my career path.</p>
-      </div>
-      <div class="education-timeline">
-        <!-- Education Item 1 -->
-        <div class="education-item reveal">
-          <div class="education-dot"></div>
-          <div class="education-card">
-            <span class="education-year">📅 2025 – Present</span>
-            <h3>Bachelor of Technology in Computer Science</h3>
-            <h4>Parul University, Vadodara, Gujarat</h4>
-            <p>
-              Pursuing B.Tech in Computer Science & (AIML) Engineering with a focus on Data Structures, Algorithms, Object-Oriented Programming, and Web Technologies. Actively participating in coding competitions and technical workshops.
+
+          <div class="about-right reveal">
+            <h3 class="about-subtitle">B.Tech (AI &amp; ML) Student · Aspiring Software Developer</h3>
+            <p class="about-bio">
+              I am a highly motivated B.Tech student specializing in <strong>Artificial Intelligence &amp; Machine Learning</strong>, with a strong foundation in programming, <strong>Data Structures &amp; Algorithms</strong>, and modern web development.
             </p>
-          </div>
-        </div>
-        <!-- Education Item 2 -->
-        <div class="education-item reveal reveal-delay-1">
-          <div class="education-dot"></div>
-          <div class="education-card">
-            <span class="education-year">📅 2023 – 2025</span>
-            <h3>Higher Secondary Education (12th)</h3>
-            <h4>Science Stream — PCM with Computer Science </h4>
-            <p>
-              Completed higher secondary education with a strong focus on Mathematics, Physics, and Computer Science, building a solid foundation for engineering studies.
+            <p class="about-bio">
+              I am passionate about building AI-powered applications and solving real-world problems through technology. I am continuously expanding my expertise in <strong>AI</strong>, <strong>Machine Learning</strong>, and <strong>Software Development</strong> while seeking internship opportunities to contribute and grow.
             </p>
+
+            <div class="about-info-grid" id="aboutInfoGrid">
+              <!-- Populated by script.js -->
+            </div>
+
+            <div class="about-resume-actions">
+              <a
+                href="assets/Naman_Kumar_Pandey_Resume.pdf"
+                download="Naman_Kumar_Pandey_Resume.pdf"
+                class="btn btn-primary btn-sm"
+              >
+                <i class="fas fa-download"></i>
+                <span>Download Resume (PDF)</span>
+                <div class="btn-glow" aria-hidden="true"></div>
+              </a>
+              <a
+                href="assets/Naman_Kumar_Pandey_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+              >
+                <i class="fas fa-arrow-up-right-from-square"></i>
+                <span>View Resume</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="roles-section reveal">
+          <div class="roles-header">
+            <h3 class="roles-title"><i class="fas fa-bullseye"></i> Focus Areas &amp; Roles</h3>
+          </div>
+          <div class="roles-grid" id="rolesGrid">
+            <!-- Populated by script.js -->
           </div>
         </div>
       </div>
-    </div>
-  </section>
-  <!-- ============================================
-       CONTACT SECTION
-       ============================================ -->
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label">Contact</span>
-        <h2 class="section-title">Let's Connect</h2>
-        <p class="section-subtitle">Have a question, opportunity, or just want to say hi? Feel free to reach out!</p>
+    </section>
+
+    <!-- ============================================
+         SKILLS / TECH STACK SECTION
+         ============================================ -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Technical Skills</span>
+          <h2 class="section-title"><span class="gradient-text">My Tech Arsenal</span></h2>
+          <p class="section-subtitle">
+            Programming languages, web technologies, core AI/CS concepts, and tools from my resume and work.
+          </p>
+        </div>
+
+        <div class="skills-categories reveal" id="skillsContainer">
+          <!-- Populated by script.js -->
+        </div>
       </div>
-      <div class="contact-grid">
-        <div class="contact-info reveal">
-          <h3>Get in Touch</h3>
-          <p>I'm always excited to hear about new opportunities, collaborate on interesting projects, or simply have a conversation about tech. Don't hesitate to reach out!</p>
-          <div class="contact-items">
-            <div class="contact-item">
-              <div class="contact-item-icon">📧</div>
-              <div class="contact-item-text">
-                <div class="label">Email</div>
-                <div class="value">namanpandey9693@gmail.com</div>
+    </section>
+
+    <!-- ============================================
+         PROJECTS SECTION
+         ============================================ -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Projects</span>
+          <h2 class="section-title"><span class="gradient-text">Things I've Built</span></h2>
+          <p class="section-subtitle">
+            Featured projects in AI assistants, structured web platforms, and generative AI prompt engineering.
+          </p>
+        </div>
+
+        <div class="filter-pills reveal" id="projectFilters" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-pill active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-pill" data-filter="ai">AI &amp; Prompt Engineering</button>
+          <button type="button" class="filter-pill" data-filter="web">Web Platform</button>
+        </div>
+
+        <div class="projects-grid reveal" id="projectsGrid">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CODING PROFILES SECTION
+         ============================================ -->
+    <section class="section coding-stats" id="coding-stats">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Coding Profiles</span>
+          <h2 class="section-title"><span class="gradient-text">Coding Activity</span></h2>
+          <p class="section-subtitle">
+            GitHub repositories, contribution activity, and algorithmic problem-solving practice.
+          </p>
+        </div>
+
+        <div class="stats-grid reveal">
+          <!-- GitHub Activity Card -->
+          <article class="github-card glass-card">
+            <div class="card-header-row">
+              <div class="card-icon-badge gh-badge">
+                <i class="fab fa-github"></i>
+              </div>
+              <div>
+                <h3>GitHub Activity</h3>
+                <p class="card-handle">@namanpandey9693</p>
+              </div>
+              <span class="live-badge" id="ghLiveBadge">LIVE</span>
+            </div>
+
+            <div class="gh-stats-row">
+              <div class="gh-stat">
+                <span class="gh-stat-num" id="ghRepos"><i class="fas fa-spinner fa-spin"></i></span>
+                <span class="gh-stat-label">Public Repos</span>
+              </div>
+              <div class="gh-stat">
+                <span class="gh-stat-num" id="ghFollowers"><i class="fas fa-spinner fa-spin"></i></span>
+                <span class="gh-stat-label">Followers</span>
+              </div>
+              <div class="gh-stat">
+                <span class="gh-stat-num" id="ghFollowing"><i class="fas fa-spinner fa-spin"></i></span>
+                <span class="gh-stat-label">Following</span>
               </div>
             </div>
-            <div class="contact-item">
-              <div class="contact-item-icon">📍</div>
-              <div class="contact-item-text">
-                <div class="label">Location</div>
-                <div class="value">Gujarat, India</div>
+
+            <div class="gh-contribution-box">
+              <div class="gh-chart-label">
+                <span>Contribution Activity</span>
+                <span class="mono-tag">github.com/namanpandey9693</span>
+              </div>
+              <div class="gh-contribution-placeholder">
+                <img
+                  src="https://ghchart.rshah.org/00d4ff/namanpandey9693"
+                  alt="GitHub contribution chart for namanpandey9693"
+                  class="gh-chart-img"
+                  id="ghChartImg"
+                  loading="lazy"
+                />
+                <p class="gh-chart-fallback" id="ghChartFallback" hidden>
+                  Contribution graph is currently unavailable — view live activity directly on GitHub.
+                </p>
               </div>
             </div>
-            <div class="contact-item">
-              <div class="contact-item-icon">🎓</div>
-              <div class="contact-item-text">
-                <div class="label">University</div>
-                <div class="value">Parul University</div>
+
+            <a
+              href="https://github.com/namanpandey9693"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-sm profile-visit-btn"
+            >
+              <i class="fab fa-github"></i>
+              <span>Visit Profile</span>
+              <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </article>
+
+          <!-- LeetCode Profile Card -->
+          <article class="leetcode-card glass-card">
+            <div class="card-header-row">
+              <div class="card-icon-badge lc-badge">
+                <i class="fas fa-code"></i>
+              </div>
+              <div>
+                <h3>LeetCode Profile</h3>
+                <p class="card-handle">@Naman_pandey_01</p>
+              </div>
+              <span class="live-badge" id="lcLiveBadge">LIVE</span>
+            </div>
+
+            <div class="lc-total">
+              <span class="lc-total-number" id="lcTotalSolved"><i class="fas fa-spinner fa-spin"></i></span>
+              <span class="lc-total-label">Problems Solved</span>
+            </div>
+
+            <div class="lc-breakdown">
+              <div class="lc-level lc-easy">
+                <span class="lc-dot"></span>
+                <span class="lc-level-name">Easy</span>
+                <span class="lc-level-count" id="lcEasy">—</span>
+              </div>
+              <div class="lc-level lc-medium">
+                <span class="lc-dot"></span>
+                <span class="lc-level-name">Medium</span>
+                <span class="lc-level-count" id="lcMedium">—</span>
+              </div>
+              <div class="lc-level lc-hard">
+                <span class="lc-dot"></span>
+                <span class="lc-level-name">Hard</span>
+                <span class="lc-level-count" id="lcHard">—</span>
+              </div>
+            </div>
+
+            <a
+              href="https://leetcode.com/u/Naman_pandey_01/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-sm profile-visit-btn lc-visit-btn"
+            >
+              <i class="fas fa-code"></i>
+              <span>Visit Profile</span>
+              <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </article>
+        </div>
+
+        <div class="linkedin-profile-strip glass-card reveal">
+          <div class="linkedin-strip-left">
+            <div class="card-icon-badge li-badge">
+              <i class="fab fa-linkedin-in"></i>
+            </div>
+            <div>
+              <h3>LinkedIn Professional Profile</h3>
+              <p class="card-handle">linkedin.com/in/naman-pandey-744313379</p>
+            </div>
+          </div>
+          <a
+            href="https://www.linkedin.com/in/naman-pandey-744313379"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-sm"
+          >
+            <i class="fab fa-linkedin-in"></i>
+            <span>Visit Profile</span>
+            <i class="fas fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CERTIFICATIONS SECTION
+         ============================================ -->
+    <section class="section certifications" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Certifications</span>
+          <h2 class="section-title"><span class="gradient-text">Credentials &amp; Learning</span></h2>
+          <p class="section-subtitle">
+            Verified certifications across Artificial Intelligence, Machine Learning, and Cloud Computing.
+          </p>
+        </div>
+
+        <div class="filter-pills reveal" id="certFilters" role="tablist" aria-label="Filter certifications">
+          <button type="button" class="filter-pill active" data-filter="all">All</button>
+          <button type="button" class="filter-pill" data-filter="ai">AI &amp; ML</button>
+          <button type="button" class="filter-pill" data-filter="cloud">Cloud</button>
+          <button type="button" class="filter-pill" data-filter="tech">Technology</button>
+        </div>
+
+        <div class="cert-grid reveal" id="certGrid">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         ACHIEVEMENTS SECTION
+         ============================================ -->
+    <section class="section achievements" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Achievements</span>
+          <h2 class="section-title"><span class="gradient-text">Hackathons &amp; Events</span></h2>
+          <p class="section-subtitle">
+            Competitions and technical programs participated in with verified participation certificates.
+          </p>
+        </div>
+
+        <div class="achievements-grid reveal" id="achievementsGrid">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         EDUCATION SECTION
+         ============================================ -->
+    <section class="section education" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Education</span>
+          <h2 class="section-title"><span class="gradient-text">Academic Journey</span></h2>
+          <p class="section-subtitle">
+            Undergraduate specialization in Artificial Intelligence &amp; Machine Learning.
+          </p>
+        </div>
+
+        <div class="timeline reveal" id="educationTimeline">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT SECTION
+         ============================================ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title"><span class="gradient-text">Let's Build Something Together</span></h2>
+          <p class="section-subtitle">
+            Open to internships, AI/ML collaborations, and software engineering opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div class="contact-info">
+            <h3 class="contact-subtitle">Get in Touch</h3>
+            <p class="contact-text">
+              I'm actively looking for internship opportunities and exciting projects in AI, Machine Learning, and Software Development. Feel free to reach out or grab a copy of my resume below.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item glass-card">
+                <div class="contact-icon-wrapper">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-item-body">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:namanpandey9693@gmail.com" class="contact-value">namanpandey9693@gmail.com</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-email-btn"
+                  id="copyEmailBtn"
+                  title="Copy email address"
+                  aria-label="Copy email address"
+                >
+                  <i class="far fa-copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-item glass-card">
+                <div class="contact-icon-wrapper">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-item-body">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Vadodara, Gujarat, India</span>
+                </div>
+              </div>
+
+              <div class="contact-item glass-card">
+                <div class="contact-icon-wrapper">
+                  <i class="fas fa-university"></i>
+                </div>
+                <div class="contact-item-body">
+                  <span class="contact-label">Education</span>
+                  <span class="contact-value">Parul University · B.Tech AI &amp; ML (2029)</span>
+                </div>
+              </div>
+
+              <div class="contact-resume-card glass-card">
+                <div class="contact-resume-text">
+                  <span class="contact-label">Resume PDF</span>
+                  <span class="contact-value">Naman_Kumar_Pandey_Resume.pdf</span>
+                </div>
+                <div class="contact-resume-btns">
+                  <a
+                    href="assets/Naman_Kumar_Pandey_Resume.pdf"
+                    download="Naman_Kumar_Pandey_Resume.pdf"
+                    class="btn btn-primary btn-sm"
+                  >
+                    <i class="fas fa-download"></i>
+                    <span>Download</span>
+                  </a>
+                  <a
+                    href="assets/Naman_Kumar_Pandey_Resume.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                  >
+                    <i class="fas fa-eye"></i>
+                    <span>View</span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
-          <div class="social-links">
-            <a href="https://github.com/namanpandey9693" target="_blank" class="social-link" aria-label="GitHub profile" title="GitHub">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-            </a>
-            <a href="https://www.linkedin.com/in/naman-pandey-744313379?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-link" aria-label="LinkedIn profile" title="LinkedIn">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            </a>
-            <a href="https://x.com/its__nmn_01" target="_blank" class="social-link" aria-label="Twitter profile" title="Twitter">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </a>
-            <a href="https://www.instagram.com/its_nmn__01?igsh=MW0yam9zN3h1aDhtMA==" target="_blank" class="social-link" aria-label="Instagram profile" title="Instagram">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-            </a>
+
+          <div class="contact-form-wrapper glass-card">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="formName">Full Name</label>
+                <input type="text" id="formName" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="formEmail">Email Address</label>
+                <input type="email" id="formEmail" name="email" placeholder="you@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="formSubject">Subject</label>
+                <input type="text" id="formSubject" name="subject" placeholder="Internship Opportunity / Collaboration" />
+              </div>
+              <div class="form-group">
+                <label for="formMessage">Message</label>
+                <textarea id="formMessage" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-submit" id="sendMsgBtn">
+                  <span>Send Message</span>
+                  <i class="fas fa-paper-plane"></i>
+                  <div class="btn-glow" aria-hidden="true"></div>
+                </button>
+                <a
+                  href="mailto:namanpandey9693@gmail.com"
+                  class="btn btn-outline btn-mailto"
+                  id="directMailBtn"
+                >
+                  <i class="fas fa-arrow-up-right-from-square"></i>
+                  <span>Open Mail App</span>
+                </a>
+              </div>
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
           </div>
         </div>
-        <div class="contact-form-wrapper reveal reveal-delay-1">
-          <form id="contactForm">
-            <div class="form-group">
-              <label for="name" class="form-label">Full Name</label>
-              <input type="text" id="name" class="form-input" placeholder="full name" required>
-            </div>
-            <div class="form-group">
-              <label for="email" class="form-label">Email Address</label>
-              <input type="email" id="email" class="form-input" placeholder="your@gmail.com" required>
-            </div>
-            <div class="form-group">
-              <label for="subject" class="form-label">Subject</label>
-              <input type="text" id="subject" class="form-input" placeholder="Internship Opportunity">
-            </div>
-            <div class="form-group">
-              <label for="message" class="form-label">Message</label>
-              <textarea id="message" class="form-textarea" placeholder="Write your message here..." required></textarea>
-            </div>
-            <button type="submit" class="form-submit">
-              Send Message
-              <span>→</span>
-            </button>
-            <div class="form-success" id="formSuccess">
-              ✅ Message sent successfully! I'll get back to you soon.
-            </div>
-          </form>
+
+        <div class="contact-socials reveal" id="contactSocials">
+          <!-- Populated by script.js -->
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
+
   <!-- ============================================
        FOOTER
        ============================================ -->
-  <footer class="footer">
+  <footer class="footer" id="footer">
     <div class="container">
       <div class="footer-content">
-        <a href="#hero" class="footer-logo">
-          Portfolio<span class="dot"></span>
+        <a href="#home" class="footer-logo">
+          <span class="gradient-text">Naman Kumar Pandey</span>
         </a>
         <div class="footer-links">
-          <a href="#about" class="footer-link">About</a>
-          <a href="#skills" class="footer-link">Skills</a>
-          <a href="#projects" class="footer-link">Projects</a>
-          <a href="#education" class="footer-link">Education</a>
-          <a href="#contact" class="footer-link">Contact</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
         </div>
-        <div class="footer-divider"></div>
-        <p class="footer-bottom">
-          © 2026 Portfolio. Designed & Built with <span>♥</span> by Naman pandey
+        <div class="footer-socials" id="footerSocials">
+          <!-- Populated by script.js -->
+        </div>
+        <p class="footer-copy">
+          &copy; 2026 Naman Kumar Pandey. Built with precision.
         </p>
       </div>
     </div>
   </footer>
+
   <!-- Scroll to Top Button -->
-  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
-  <!-- Blink animation for cursor -->
-  <style>
-    @keyframes blink {
-      0%, 50% { opacity: 1; }
-      51%, 100% { opacity: 0; }
-    }
-  </style>
+  <button class="scroll-top" id="scrollTop" type="button" aria-label="Scroll back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ============================================
+       PROJECT DETAILS MODAL
+       ============================================ -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="modal-content glass-card">
+      <div class="modal-header">
+        <span class="modal-kicker" id="projectModalCategory">Project</span>
+        <button type="button" class="close-modal-btn" id="closeProjectModal" aria-label="Close project details">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="project-modal-media">
+        <img id="projectModalImg" src="" alt="" />
+      </div>
+      <h3 class="project-modal-title gradient-text" id="projectModalTitle"></h3>
+      <p class="project-modal-desc" id="projectModalDesc"></p>
+      <ul class="project-modal-highlights" id="projectModalHighlights"></ul>
+      <div class="project-tags" id="projectModalTags"></div>
+      <div class="modal-footer-actions" id="projectModalActions"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
